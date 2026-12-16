@@ -30,3 +30,7 @@ Payment: either `wallet-private-key` (a dedicated wallet holding a little USDC o
 Want an AI exploit review in the same check? Use [Unicode Safety & Signed PR Review](https://github.com/writerslogic/pre-merge-review-action), which bundles this gate with the exploit gatekeeper.
 
 Outputs: `merge-approved` and `report`. The job summary lists each rule hit with file and line.
+
+## License
+
+[See the license for terms of use.](LICENSE)
