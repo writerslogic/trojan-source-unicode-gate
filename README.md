@@ -34,3 +34,11 @@ Outputs: `merge-approved` and `report`. The job summary lists each rule hit with
 ## License
 
 [See the license for terms of use.](LICENSE)
+
+## Contributing
+
+[See the contribution guidelines.](CONTRIBUTING.md)
+
+## Security
+
+[Report vulnerabilities through the security policy.](SECURITY.md)
